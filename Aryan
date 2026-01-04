@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Elite Game Vault | AAA Account Deals</title>
+    <style>
+        body {
+            background-color: #0f0f0f;
+            color: white;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            text-align: center;
+        }
+        header {
+            padding: 50px 20px;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('your-background-image.jpg');
+            border-bottom: 2px solid #e74c3c;
+        }
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 20px;
+        }
+        .deal-badge {
+            background-color: #e74c3c;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+        .card {
+            background: #1a1a1a;
+            padding: 20px;
+            border-radius: 10px;
+            border: 1px solid #333;
+            transition: transform 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-10px);
+            border-color: #e74c3c;
+        }
+        .price {
+            font-size: 2em;
+            color: #2ecc71;
+            margin: 10px 0;
+        }
+        .buy-btn {
+            background-color: #e74c3c;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            font-size: 1.1em;
+            border-radius: 5px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        footer {
+            padding: 40px;
+            font-size: 0.8em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <span class="deal-badge">Flash Sale Live</span>
+    <h1>ELITE GAME VAULT</h1>
+    <p>Premium AAA Gaming Accounts at Unbeatable Prices</p>
+</header>
+
+<div class="container">
+    <h2>Current Bundle: The "Titan" Pack</h2>
+    <p>Get full access to 6 legendary titles with one secure login.</p>
+
+    <div class="grid">
+        <div class="card">
+            <h3>The Games</h3>
+            <ul style="text-align: left; list-style: none; padding: 0;">
+                <li>🔥 Spider-Man 2</li>
+                <li>🔥 Red Dead Redemption II</li>
+                <li>🔥 Black Myth: Wukong</li>
+                <li>🔥 God of War Ragnarok</li>
+                <li>🔥 Forza Horizon 5</li>
+                <li>🔥 GTA V</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>Account Details</h3>
+            <p>Full Gmail Access Included</p>
+            <p>100% Secure Transfer</p>
+            <div class="price">₹40</div>
+            <a href="https://wa.me/YOURNUMBER" class="buy-btn">BUY NOW VIA WHATSAPP</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 Elite Game Vault. All rights reserved. <br> Games are property of their respective developers.</p>
+</footer>
+
+</body>
+</html>
